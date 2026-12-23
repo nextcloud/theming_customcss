@@ -1,5 +1,6 @@
 { "translations": {
     "Saved" : "सहेजा गया",
+    "Error" : "त्रुटि",
     "Save" : "Save"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
